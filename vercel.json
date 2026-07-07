@@ -4,11 +4,6 @@
   "installCommand": "npm install",
   "framework": "vite",
   "regions": ["sin1"],
-  "functions": {
-    "server.ts": {
-      "maxDuration": 30
-    }
-  },
   "rewrites": [
     {
       "source": "/api/(.*)",
