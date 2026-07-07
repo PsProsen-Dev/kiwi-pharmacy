@@ -1,0 +1,6 @@
+{
+  "name": "Kiwi Pharmacy",
+  "description": "A modern, skincare-first neighbourhood pharmacy in Saktigarh, Siliguri, West Bengal, India, combining clinical local care with science-backed skin wellness and AI-assisted education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
